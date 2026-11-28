@@ -1,0 +1,42 @@
+export const chats = [
+  {
+    id: 1,
+    image: "https://i.pravatar.cc/150?img=12",
+    name: "Ahmed Ali",
+    message: "Hey! How are you?",
+    time: "10:30 AM",
+    messagecount: 2,
+  },
+  {
+    id: 2,
+    image: "https://i.pravatar.cc/150?img=5",
+    name: "Sara Khan",
+    message: "I will call you later.",
+    time: "09:45 AM",
+    messagecount: 5,
+  },
+  {
+    id: 3,
+    image: "https://i.pravatar.cc/150?img=8",
+    name: "Usman Malik",
+    message: "Project is completed!",
+    time: "Yesterday",
+    messagecount: 0,
+  },
+  {
+    id: 4,
+    image: "https://i.pravatar.cc/150?img=9",
+    name: "Ayesha Noor",
+    message: "Please send me the documents.",
+    time: "Yesterday",
+    messagecount: 3,
+  },
+  {
+    id: 5,
+    image: "https://i.pravatar.cc/150?img=15",
+    name: "Hassan Ahmed",
+    message: "Thank you so much!",
+    time: "Monday",
+    messagecount: 0,
+  },
+];
